@@ -29,7 +29,7 @@ python --version
 Clona el repositorio y entra en la carpeta del proyecto:
 
 ```bash
-git clone <https://github.com/akkavirux/ahorcado.git>
+git clone https://github.com/akkavirux/ahorcado.git
 cd ahorcado
 ```
 
