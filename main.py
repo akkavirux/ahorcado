@@ -1,3 +1,11 @@
+########################################
+#    CREADO POR: Víctor García         #
+#    FECHA: 30/11/2026                 #
+#    VERSIÓN: 1.0                      #
+########################################
+
+
+
 from palabras import elegir_palabra
 from dibujos import dibujos
 
