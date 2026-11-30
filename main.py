@@ -5,7 +5,6 @@
 ########################################
 
 
-
 from palabras import elegir_palabra
 from dibujos import dibujos
 
